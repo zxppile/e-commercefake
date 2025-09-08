@@ -1,0 +1,21 @@
+[
+    {
+      "nome": "O Pequeno Príncipe",
+      "preco": 29.90,
+      "imagem": "imagens/livro1.jpg",
+      "descricao": "Um clássico da literatura infantil sobre amizade e imaginação."
+    },
+    {
+      "nome": "1984",
+      "preco": 39.90,
+      "imagem": "imagens/livro2.jpg",
+      "descricao": "Distopia futurista que questiona o totalitarismo e o controle social."
+    },
+    {
+      "nome": "Dom Casmurro",
+      "preco": 24.50,
+      "imagem": "imagens/livro3.jpg",
+      "descricao": "Romance brasileiro que aborda ciúmes e suspeitas."
+    }
+  ]
+  
